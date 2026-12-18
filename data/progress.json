@@ -1,0 +1,3233 @@
+{
+  "generatedAt": "2026-12-18T14:31:40.094Z",
+  "title": "Learning Progress",
+  "subtitle": "Mobile Middle (RN + native) → Tech Lead",
+  "tagline": "Mobile first: Android → iOS → React Native · dài hạn Tech Lead",
+  "targetDate": "2027-03-01",
+  "planBDate": "2027-04-30",
+  "focus": "Android legacy",
+  "updated": {
+    "progress": "2026-11-30",
+    "tracker": "2026-11-08",
+    "calendar": "2026-11-15",
+    "resume": "2026-11-17",
+    "plan": "2026-11-08"
+  },
+  "journey": 22,
+  "rubric": [
+    {
+      "percent": 0,
+      "level": "—",
+      "desc": "haven't touched it"
+    },
+    {
+      "percent": 20,
+      "level": "Aware",
+      "desc": "follow tutorials, recognise the terms, copy patterns"
+    },
+    {
+      "percent": 40,
+      "level": "Working",
+      "desc": "build the happy path with the docs open"
+    },
+    {
+      "percent": 60,
+      "level": "Proficient",
+      "desc": "build independently, explain the trade-offs you chose"
+    },
+    {
+      "percent": 80,
+      "level": "Advanced",
+      "desc": "debug deeply, handle edge cases, teach it to a teammate"
+    },
+    {
+      "percent": 100,
+      "level": "Mastery",
+      "desc": "design & architect it from first principles"
+    }
+  ],
+  "phases": [
+    {
+      "name": "1 · Foundations (Docker · Postgres · Git)",
+      "percent": 80,
+      "note": ""
+    },
+    {
+      "name": "2 · Backend (Java/Spring first, then Node)",
+      "percent": 50,
+      "note": "Spring hello + JWT login done; Auth /me support backlog — existing Bearer test fails"
+    },
+    {
+      "name": "3 · Web frontend (React → TS)",
+      "percent": 0,
+      "note": ""
+    },
+    {
+      "name": "4 · Mobile (RN · Flutter · native progressions)",
+      "percent": 0,
+      "note": ""
+    },
+    {
+      "name": "5 · Cross-cutting (networking · system design · architecture)",
+      "percent": 5,
+      "note": ""
+    }
+  ],
+  "skills": [
+    {
+      "domain": "PostgreSQL",
+      "percent": 30,
+      "movedBy": "schema design, citext, triggers, soft-delete, partial unique indexes, psql"
+    },
+    {
+      "domain": "Docker",
+      "percent": 30,
+      "movedBy": "images/containers/volumes/registry model, Compose, lifecycle, the 3 config gotchas"
+    },
+    {
+      "domain": "Git & team workflow",
+      "percent": 30,
+      "movedBy": "branches, conventional commits, PR flow, history rewrite + force-push"
+    },
+    {
+      "domain": "React Native",
+      "percent": 28,
+      "movedBy": "L2 pass — FlatList virtualization ≠ pagination; re-render bình thường; list jank check FlatList first"
+    },
+    {
+      "domain": "Android native (Kotlin/Java)",
+      "percent": 20,
+      "movedBy": "baseline tự đánh giá"
+    },
+    {
+      "domain": "iOS native (Swift)",
+      "percent": 18,
+      "movedBy": "baseline tự đánh giá"
+    },
+    {
+      "domain": "Flutter",
+      "percent": 22,
+      "movedBy": "baseline tự đánh giá"
+    },
+    {
+      "domain": "Architecture / clean code",
+      "percent": 26,
+      "movedBy": "multi-line balanced ledger, fiscal period gates, idempotent depreciation & budget-vs-actual"
+    },
+    {
+      "domain": "TypeScript",
+      "percent": 15,
+      "movedBy": "NestJS ERP services (payroll PIT/insurance, asset depreciation, budget, customer, timeleave caps)"
+    },
+    {
+      "domain": "Networking",
+      "percent": 18,
+      "movedBy": ""
+    },
+    {
+      "domain": "React (web)",
+      "percent": 5,
+      "movedBy": "not started"
+    },
+    {
+      "domain": "System design",
+      "percent": 16,
+      "movedBy": "cross-service ERP boundaries, idempotent sourceRef postings, least-privilege PG grants"
+    },
+    {
+      "domain": "Node.js (backend)",
+      "percent": 0,
+      "movedBy": "deferred — Java/Spring chosen first (ADR-0003)"
+    },
+    {
+      "domain": "Java / Spring Boot",
+      "percent": 60,
+      "movedBy": "oral review 2026-10-12/13 — recalibrated from 88%: collections/equality solid; String, exceptions, DI/scopes and proxy boundaries need independent recheck"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-01",
+      "domain": "TypeScript / Architecture / System design",
+      "change": "10→15% / 23→26% / 12→16%",
+      "what": "ERP-1 business logic wave across office services: Vietnam 2026 PIT + insurance engine, straight-line asset depreciation, multi-line balanced journal + fiscal periods + trial balance, budget-vs-actual, OT monthly/annual caps, customer tax/credit profile, and statutory rule seeds",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-10-13",
+      "domain": "Java / Spring Boot",
+      "change": "88%→60%",
+      "what": "review questions 1–18: sound equality/hash, mutable-key and collection reasoning; corrected String allocation/GC, compile-time overload, checked exceptions, DI/DIP/scopes, tenant race and transactional self-invocation. 60% is a provisional fundamentals estimate, not an interview-readiness score; explanations supplied by the tutor need independent retesting.",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-09-29",
+      "domain": "React Native",
+      "change": "→28%",
+      "what": "L2 — FlatList chỉ mount gần viewport; pagination ≠ virtualization; re-render state/props không xấu; list giật → check FlatList trước (+ ảnh / renderItem)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-09-29",
+      "domain": "React Native",
+      "change": "→22%",
+      "what": "L1 threads/Bridge/JSI — junior→mid pass (UI native vs JS logic; list jank hướng đúng; bổ sung virtualization ≠ pagination)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-05-27",
+      "domain": "Docker",
+      "change": "→30%",
+      "what": "images/containers/volumes/registry, Compose lifecycle, and why 3 \"can't read config\" errors had 3 different causes",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-05-27",
+      "domain": "PostgreSQL",
+      "change": "→30%",
+      "what": "users/employees schema, citext, timestamptz, updated_at trigger, soft-delete + partial unique indexes — verified live, not just read",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-05-27",
+      "domain": "Git & workflow",
+      "change": "→30%",
+      "what": "conventional commits, solo-PR flow, and a full history rewrite (filter-branch + force-push) with its ripple-effect lesson",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-06-14",
+      "domain": "Java / Spring Boot",
+      "change": "→5%",
+      "what": "lesson 1 — mise+Temurin toolchain, JDK vs JVM, first program; hit a live UnsupportedClassVersionError → bytecode versioning + --release 17 to target the job-market floor",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-06-14",
+      "domain": "Java / Spring Boot",
+      "change": "→8%",
+      "what": "lesson 2 — types & syntax: primitives vs objects, wrappers + autoboxing, the Integer-cache == trap (== is reference; use .equals())",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-06",
+      "domain": "Java / Spring Boot",
+      "change": "→12%",
+      "what": "lessons 3–4 — control flow + methods; Employee class with fields/constructor/instance method; discovered javac auto-compiles dependencies",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-06",
+      "domain": "Java / Spring Boot",
+      "change": "→15%",
+      "what": "lesson 5 — encapsulation (private + getters), ArrayList, HrTeam wrapper, for-each loop",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-06",
+      "domain": "Java / Spring Boot",
+      "change": "→18%",
+      "what": "lesson 6 — HashMap directory by email; null vs JS undefined; nested methods not allowed in Java",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-06",
+      "domain": "Java / Spring Boot",
+      "change": "→20%",
+      "what": "lesson 7 — custom checked exception (constructors not inherited → super(message)), throw-instead-of-null, catch keeps the program alive",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-07",
+      "domain": "Java / Spring Boot",
+      "change": "→23%",
+      "what": "lesson 8 — interface as contract, implements + @Override, repository pattern, constructor injection by hand (the pattern Spring automates)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-07",
+      "domain": "Java / Spring Boot",
+      "change": "→26%",
+      "what": "lesson 9 (bug-hunt format) — fixed missing super(...), a case-typo that silently killed dynamic dispatch (→ always @Override), and variable-type vs object-type (instanceof + cast)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-11",
+      "domain": "Java / Spring Boot",
+      "change": "→29%",
+      "what": "lesson 10 (mixed-drill) — solo-wrote multi-level Manager + caught the override-vs-overload compile bug; gave up on the silent equals without hashCode bug → learned the pair is inseparable & why HashSet fails quietly (identity hashCode → wrong bucket → equals never called)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-11",
+      "domain": "Java / Spring Boot",
+      "change": "→33%",
+      "what": "lesson 11 (mixed-drill) — solo-wrote generic Repository, fixed both bugs unaided: missing bounded type (why unbounded T is just Object) and silent logic bug; clarified IDE auto-compile (Eclipse JDT emits error-throwing .class) vs javac (refuses broken builds) — and why running stale/partial bytecode is a trap",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-11",
+      "domain": "Java / Spring Boot",
+      "change": "→37%",
+      "what": "lesson 12 (mixed-drill) — fixed gap + both bugs unaided: wrote modern Comparator.comparingDouble(Employee::monthlyPay).reversed(), fixed Map.add→.put (Map isn't a Collection) and a reversed compareTo (sort sign rule). Empirically confirmed java X.java won't compile sibling sources — his IDE \"no-compile\" run works only because Eclipse JDT pre-builds .class on save",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-11",
+      "domain": "Java / Spring Boot",
+      "change": "→41%",
+      "what": "lesson 13 (mixed-drill) — declarative Streams (imperative for-loop → filter/map/collect), method references, lazy intermediate vs terminal ops, Stream has no .sum() (need mapToDouble), Optional as null's typed replacement; fixed both bugs + gap unaided. Parked a React Native callback: analyse why Streams & JSX are both \"declarative\"",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-16",
+      "domain": "Java / Spring Boot",
+      "change": "→45%",
+      "what": "lesson 14 (mixed-drill) — wrote Function lambda gap; fixed @FunctionalInterface with 2 abstract methods (compile) + * 0.01 vs claimed 10% (silent logic); behavior-as-data via HrOps.report(Predicate, Function)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-23",
+      "domain": "Java / Spring Boot",
+      "change": "→48%",
+      "what": "lesson 15 (mixed-drill) — solo-wrote Department enum (constructor + label); fixed record extends Employee (records can't extend classes) and swapped switch labels ENGINEERING↔HR",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-23",
+      "domain": "Java / Spring Boot",
+      "change": "→51%",
+      "what": "lesson 16 (mixed-drill) — wrote inclusive leave-day math (between + 1), replaced the wrong Duration.between(LocalDate, LocalDate) idea with date-safe logic, and learned that Period.getDays() is not total days across months",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-11",
+      "domain": "Java / Spring Boot",
+      "change": "→54%",
+      "what": "lesson 17 (mixed-drill) — wrote CSV parseLine + IllegalArgumentException; fixed record accessor compile issue; removed try/catch that swallowed bad input so fail-fast actually crashes the process",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-19",
+      "domain": "Java / Spring Boot",
+      "change": "→57%",
+      "what": "lesson 18 (mixed-drill) — wrote PayrollService.totalSalary in the right package; commented out InternalId instead of making it public (package-private stays hidden); dropped / 10 so total prints 6800",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-21",
+      "domain": "Java / Spring Boot",
+      "change": "→60%",
+      "what": "lesson 19 (mixed-drill) — wrote netPay; fixed PayrollService.netPay→north.netPay; made taxRate instance so north/south keep different rates (static shared state was the silent bug)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-22",
+      "domain": "Java / Spring Boot",
+      "change": "→63%",
+      "what": "lesson 20 (mixed-drill) — wrote synchronized punch(), called counter.punch() (not static), join() before reading count; 20_000 stable",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-24",
+      "domain": "Java / Spring Boot",
+      "change": "→66%",
+      "what": "lesson 21 (mixed-drill) — added application plugin, mainClass.set(\"hr.App\"), toolchain 8→17 (record + no JDK 8 on machine); IDE package false alarm from wrong source root",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-24",
+      "domain": "Java / Spring Boot",
+      "change": "→69%",
+      "what": "lesson 22 (mixed-drill) — JUnit Jupiter deps + useJUnitPlatform(); fixed reset assertion 2→0; wrote punchTwice gap; ./gradlew test 3/3 green",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-24",
+      "domain": "Java / Spring Boot",
+      "change": "→72%",
+      "what": "lesson 23 (mixed-drill) — wrote PunchService.punch; added mockito-junit-jupiter; fixed inactive verify times(1)→never()/times(0); collaborator testing = Spring service test pattern",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-24",
+      "domain": "Java / Spring Boot",
+      "change": "→75%",
+      "what": "lesson 24 (mixed-drill) — @HrService(\"punch\") on class; moved @HrService off method (@Target(TYPE)); SOURCE→RUNTIME so scanner found punch+leave (total 2)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-25",
+      "domain": "Java / Spring Boot",
+      "change": "→78%",
+      "what": "lesson 25 (mixed-drill) — jackson-databind (not core alone), JsonCodec.toJson + JsonProcessingException wrap; punch inactive → 403 not 200",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-25",
+      "domain": "Java / Spring Boot",
+      "change": "→82%",
+      "what": "lesson 26 (mixed-drill) — spring-boot-starter-web (not bare starter), fixed /healt→/health, returned UP; ./gradlew test + live curl {\"status\":\"UP\"}",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-25",
+      "domain": "Java / Spring Boot",
+      "change": "→85%",
+      "what": "lesson 27 (mixed-drill) — /api/login wire contract vs fixture; blank usrPwd; IllegalArgumentException→401; stub user/secret",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-08-25",
+      "domain": "Java / Spring Boot",
+      "change": "→88%",
+      "what": "lesson 28 (mixed-drill) — jjwt issueAccessToken (sub/iat/exp), long HMAC secret, runtime jjwt-impl+jackson; LoginService uses real JWT",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-11",
+      "domain": "System design",
+      "change": "→12%",
+      "what": "reference app → hr-core roadmap: monolith-first vertical slices, RN parity plan, microservice extraction order (strangler)",
+      "source": "hr-core"
+    },
+    {
+      "date": "2026-07-11",
+      "domain": "Architecture / clean code",
+      "change": "→20%",
+      "what": "ADR-0004 — reference app as reference spec; slice backlog + API unification rules",
+      "source": "hr-core"
+    }
+  ],
+  "cards": [
+    {
+      "id": "A01",
+      "track": "android",
+      "title": "Activity, View, reference và lifecycle",
+      "c": "retest",
+      "h": "todo",
+      "evidence": "06/11: biết request không tự huỷ; còn nhầm callback A cập nhật B; GC còn cần nền reference. Chưa tự giải đúng biến thể."
+    },
+    {
+      "id": "A02",
+      "track": "android",
+      "title": "Java cho callback và Android",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "A03",
+      "track": "android",
+      "title": "State qua rotation và process death",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "A04",
+      "track": "android",
+      "title": "Async, cancellation và main thread",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "A05",
+      "track": "android",
+      "title": "Fragment, list và navigation legacy",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "A06",
+      "track": "android",
+      "title": "Kotlin và chuyển đổi ngôn ngữ",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "A07",
+      "track": "android",
+      "title": "ViewModel, StateFlow và coroutines",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "A08",
+      "track": "android",
+      "title": "Compose và Views interop",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "I01",
+      "track": "ios",
+      "title": "Swift, UIKit và layout",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "I02",
+      "track": "ios",
+      "title": "ARC, ownership và delegate",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "I03",
+      "track": "ios",
+      "title": "URLSession, GCD và UIKit gate",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "I04",
+      "track": "ios",
+      "title": "SwiftUI state và identity",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "I05",
+      "track": "ios",
+      "title": "Swift concurrency và interop",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R01",
+      "track": "rn",
+      "title": "JS/TS runtime cho RN",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R02",
+      "track": "rn",
+      "title": "React class → hooks",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R03",
+      "track": "rn",
+      "title": "RN legacy runtime và list",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R04",
+      "track": "rn",
+      "title": "Android legacy NativeModule",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R05",
+      "track": "rn",
+      "title": "iOS legacy NativeModule",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R06",
+      "track": "rn",
+      "title": "Legacy native view và boundary gate",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R07",
+      "track": "rn",
+      "title": "JSI, Hermes, Codegen và TurboModules",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "R08",
+      "track": "rn",
+      "title": "Fabric và đo boundary",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "E01",
+      "track": "rn",
+      "title": "Expo workflows và native code",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "E02",
+      "track": "rn",
+      "title": "RN integration, session và build",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B01",
+      "track": "backend",
+      "title": "Java/Spring nền cần retest",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B02",
+      "track": "backend",
+      "title": "HTTP, JWT và Bearer /me",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B03",
+      "track": "backend",
+      "title": "SQL schema, JOIN và NULL",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B04",
+      "track": "backend",
+      "title": "Migration và DB-backed login",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B05",
+      "track": "backend",
+      "title": "Leave API, validation và ownership",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B06",
+      "track": "backend",
+      "title": "Transaction và concurrent approval",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B07",
+      "track": "backend",
+      "title": "Index và query plan",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "B08",
+      "track": "backend",
+      "title": "Timeout, retry và idempotency",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "W01",
+      "track": "web",
+      "title": "JS/TS cho React web",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "W02",
+      "track": "web",
+      "title": "React state, effect và form",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "W03",
+      "track": "web",
+      "title": "Auth và data fetching thật",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "W04",
+      "track": "web",
+      "title": "Manager approve/reject và cache",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "Q01",
+      "track": "review",
+      "title": "Retrieval, DSA, system design và technical English",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "Q02",
+      "track": "review",
+      "title": "Mock và clean checkout",
+      "c": "todo",
+      "h": "todo",
+      "evidence": ""
+    }
+  ],
+  "sessionLog": [
+    {
+      "date": "2026-11-06",
+      "card": "A01 / C",
+      "minutes": null,
+      "result": "C=retest; đọc bài nền rồi biến thể mới; H chưa chạy.",
+      "note": "Đúng request không tự huỷ; sai target callback A/B; trả lời GC chưa giải thích reference. Tutor đã sửa, chưa retest độc lập."
+    }
+  ],
+  "retest": [
+    {
+      "added": "2026-11-06",
+      "card": "A01",
+      "question": "Callback A cập nhật View nào khi B đã tạo? (target instance)",
+      "due1": "2026-11-07",
+      "due2": "2026-11-13",
+      "result": "—"
+    },
+    {
+      "added": "2026-11-06",
+      "card": "A01",
+      "question": "Vì sao A destroy rồi vẫn chưa bị GC? (reachability, không phải “cache”)",
+      "due1": "2026-11-07",
+      "due2": "2026-11-13",
+      "result": "—"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "MH01",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-08",
+      "slot": "Mobile H 60′",
+      "text": "A01-C retest tại nhà: tự trace 3 biến thể trong bài A01 (không hint) → nếu pass: A01-H dựng ProfileActivity Java/XML, log instance ID + lifecycle"
+    },
+    {
+      "id": "MC01",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-10",
+      "slot": "Mobile C 45′",
+      "text": "A02-C bài nền: interface, lambda vs anonymous class this, static field giữ Activity (nếu A01 chưa pass thứ Bảy: buổi này = A01 retest lần 2)"
+    },
+    {
+      "id": "MC02",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-12",
+      "slot": "Mobile C 45′",
+      "text": "A02-C practice: 3 snippet (callback capture, static Activity, interface callback): ai giữ ai, Context nào phù hợp"
+    },
+    {
+      "id": "MC03",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-17",
+      "slot": "Mobile C 45′",
+      "text": "A03-C state sống ở đâu: field / EditText view-state / Bundle; config change ≠ process death"
+    },
+    {
+      "id": "MC04",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-19",
+      "slot": "Mobile C 45′",
+      "text": "A04-C Executor/callback, main thread, request owner, cancel cooperative"
+    },
+    {
+      "id": "MC05",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-24",
+      "slot": "Mobile C 45′",
+      "text": "A04-C practice: timeline rời màn + callback muộn; cancel ≠ rollback server; + A03 retest"
+    },
+    {
+      "id": "MC06",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-25",
+      "slot": "Mobile C 90′",
+      "text": "A05-C Fragment lifecycle vs view lifecycle, RecyclerView reuse, back stack"
+    },
+    {
+      "id": "MC07",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-26",
+      "slot": "Mobile C 45′",
+      "text": "A05-C bug hunt: binding sau onDestroyView, item không reset, request lặp; chuẩn bị gate legacy"
+    },
+    {
+      "id": "MC08",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A06",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-01",
+      "slot": "Mobile C 45′",
+      "text": "A06-C Kotlin chẩn đoán nhanh: nullable, platform types, data/sealed class; Kotlin ≠ Compose"
+    },
+    {
+      "id": "MC09",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-03",
+      "slot": "Mobile C 45′",
+      "text": "A07-C ViewModel lifetime, scope/Job, suspend ≠ background thread, dispatcher"
+    },
+    {
+      "id": "MC10",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-08",
+      "slot": "Mobile C 45′",
+      "text": "A07-C StateFlow + lifecycle-aware collect; UI state loading/data/error; Hilt (ý tưởng) + cách test ViewModel"
+    },
+    {
+      "id": "MC11",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A08",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-09",
+      "slot": "Mobile C 90′",
+      "text": "A08-C composition/recomposition, state hoisting, remember/rememberSaveable, effect keys"
+    },
+    {
+      "id": "MC12",
+      "area": "mobile",
+      "mode": "C",
+      "card": "A08",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-10",
+      "slot": "Mobile C 45′",
+      "text": "A08-C practice: request trong body composable; nói lại Android old → modern trade-off 2 phút"
+    },
+    {
+      "id": "MC13",
+      "area": "mobile",
+      "mode": "C",
+      "card": "I01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-15",
+      "slot": "Mobile C 45′",
+      "text": "I01-C Swift value/reference, optional, closure; UIViewController lifecycle vs Activity"
+    },
+    {
+      "id": "MC14",
+      "area": "mobile",
+      "mode": "C",
+      "card": "I02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-17",
+      "slot": "Mobile C 45′",
+      "text": "I02-C ARC strong/weak/unowned, capture list, delegate, deinit"
+    },
+    {
+      "id": "MC15",
+      "area": "mobile",
+      "mode": "C",
+      "card": "I03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-22",
+      "slot": "Mobile C 45′",
+      "text": "I03-C URLSessionTask, callback queue, main queue, cancel race; đọc Podfile"
+    },
+    {
+      "id": "MC16",
+      "area": "mobile",
+      "mode": "C",
+      "card": "I03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-24",
+      "slot": "Mobile C 45′",
+      "text": "I03-C practice: response về sau khi pop controller; + I02 retest"
+    },
+    {
+      "id": "MC17",
+      "area": "mobile",
+      "mode": "C",
+      "card": "I04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-29",
+      "slot": "Mobile C 45′",
+      "text": "I04-C SwiftUI identity, State/Binding/StateObject/Observation theo deployment target"
+    },
+    {
+      "id": "MC18",
+      "area": "mobile",
+      "mode": "C",
+      "card": "I05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-31",
+      "slot": "Mobile C 45′",
+      "text": "I05-C async/await, task tree, cancellation, MainActor, Sendable cơ bản; Pods vs SPM"
+    },
+    {
+      "id": "MC19",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-05",
+      "slot": "Mobile C 45′",
+      "text": "R01/R02-C retest nhanh (nền đã học qua W01/W02) + React class lifecycle → hooks"
+    },
+    {
+      "id": "MC20",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-07",
+      "slot": "Mobile C 45′",
+      "text": "R03-C JS/native/UI threads, Bridge batch/serialize, Paper; retest RN L1/L2 bằng tình huống mới"
+    },
+    {
+      "id": "MC21",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-12",
+      "slot": "Mobile C 45′",
+      "text": "R04-C module/package registration, Promise/callback, queues, autolinking"
+    },
+    {
+      "id": "MC22",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-14",
+      "slot": "Mobile C 45′",
+      "text": "R04-C trace getBuildInfo JS → Android → Promise; R05-C Obj-C export + Swift interop"
+    },
+    {
+      "id": "MC23",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R06",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-19",
+      "slot": "Mobile C 45′",
+      "text": "R06-C ViewManager: props/events, main-thread view, mount/unmount"
+    },
+    {
+      "id": "MC24",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R06",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-21",
+      "slot": "Mobile C 45′",
+      "text": "R06-C bug: listener leak sau unmount; vẽ lại toàn bộ đường legacy"
+    },
+    {
+      "id": "MC25",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-21",
+      "slot": "Mobile C 45′",
+      "text": "R07-C vai trò JSI / Hermes / Codegen / TurboModules (engine ≠ interface ≠ module)"
+    },
+    {
+      "id": "MC26",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-26",
+      "slot": "Mobile C 45′",
+      "text": "R07-C so sánh đường getBuildInfo old vs new; phần nào không tự sync/thread-safe"
+    },
+    {
+      "id": "MC27",
+      "area": "mobile",
+      "mode": "C",
+      "card": "R08",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-26",
+      "slot": "Mobile C 45′",
+      "text": "R08-C Fabric ≠ TurboModule, giới hạn đo dev-mode; E01-C Expo Go vs dev build, prebuild/CNG"
+    },
+    {
+      "id": "MC28",
+      "area": "mobile",
+      "mode": "C",
+      "card": "E02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-27",
+      "slot": "Mobile C 90′",
+      "text": "E02-C trace leave mobile → API → DB → manager → refresh; 401/403/timeout; server state vs client state (React Query vs Zustand); lưu token an toàn"
+    },
+    {
+      "id": "MC29",
+      "area": "mobile",
+      "mode": "C",
+      "card": "Q02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-23",
+      "slot": "Mobile C 45′",
+      "text": "Mock week: lập gap list từ tracker, chọn 3 lỗi cũ để retest"
+    },
+    {
+      "id": "MC30",
+      "area": "mobile",
+      "mode": "C",
+      "card": "Q02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-25",
+      "slot": "Mobile C 45′",
+      "text": "Retest các gap lộ ra ở Mock #1"
+    },
+    {
+      "id": "MH02",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-11",
+      "slot": "Mobile H 90′",
+      "text": "A01-H fake request chậm, xoay khi đang loading; so sánh log với dự đoán → evidence A01"
+    },
+    {
+      "id": "MH03",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-13",
+      "slot": "Mobile H 60′",
+      "text": "A02-H fake ProfileRepository + Executor; tạo static Activity reference rồi sửa"
+    },
+    {
+      "id": "MH04",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-18",
+      "slot": "Mobile H 90′",
+      "text": "A03-H saved state cho draft; rotate vs process death (Don't keep activities / adb kill)"
+    },
+    {
+      "id": "MH05",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-20",
+      "slot": "Mobile H 60′",
+      "text": "A04-H cancel handle, cập nhật UI đúng main thread, chặn stale result"
+    },
+    {
+      "id": "MH06",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-21",
+      "slot": "Mobile H 90′",
+      "text": "A04-H rời màn/rotate khi loading, kiểm race; bắt đầu A05 Activity host + Fragment"
+    },
+    {
+      "id": "MH07",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "merged",
+      "date": "",
+      "slot": "",
+      "text": "A05-H RecyclerView leave list fixture: loading/empty/error/retry + detail Fragment, dọn binding"
+    },
+    {
+      "id": "MH08",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A05",
+      "tier": "P0",
+      "gate": "CP1 Android legacy",
+      "target": "2026-11-27",
+      "status": "todo",
+      "date": "2026-11-27",
+      "slot": "Mobile H 60′",
+      "text": "A05-H gọn: 1 Fragment + RecyclerView fixture; tái hiện binding leak sau onDestroyView và item không reset, rồi sửa → GATE Android legacy (tự giải thích Activity/Fragment/View lifetime)"
+    },
+    {
+      "id": "MH09",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A06",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-02",
+      "slot": "Mobile H 90′",
+      "text": "A06-H port model/repository sang Kotlin (giữ error cases); A07-H ViewModel đầu tiên"
+    },
+    {
+      "id": "MH10",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-04",
+      "slot": "Mobile H 60′",
+      "text": "A07-H StateFlow + repeatOnLifecycle + SavedStateHandle cho draft"
+    },
+    {
+      "id": "MH11",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-05",
+      "slot": "Mobile H 90′",
+      "text": "A07-H log task lifetime qua rotate/pop, cancellation; 1 unit test ViewModel"
+    },
+    {
+      "id": "MH12",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A08",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-11",
+      "slot": "Mobile H 60′",
+      "text": "A08-H port screen sang Compose: state hoisting, effect owner, xử lý duplicate effect"
+    },
+    {
+      "id": "MH13",
+      "area": "mobile",
+      "mode": "H",
+      "card": "A08",
+      "tier": "P0",
+      "gate": "CP2 Android modern",
+      "target": "2026-12-12",
+      "status": "todo",
+      "date": "2026-12-12",
+      "slot": "Mobile H 90′",
+      "text": "A08-H quan sát recomposition (Layout Inspector) + 1 AndroidView interop → GATE Android modern"
+    },
+    {
+      "id": "MM0",
+      "area": "mobile",
+      "mode": "H",
+      "card": "MOCK",
+      "tier": "P0",
+      "gate": "Mini-mock #0",
+      "target": "2026-12-16",
+      "status": "todo",
+      "date": "2026-12-16",
+      "slot": "Mobile H 90′",
+      "text": "MINI-MOCK #0 (90′): 30′ Android lifecycle/async/coroutines + debug 1 bug nhỏ chưa xem trước + 2 stories; 20′ ghi gap → retest queue"
+    },
+    {
+      "id": "IH01",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-17",
+      "slot": "Mobile H 45′",
+      "text": "I01-H (lab dùng xong bỏ): Xcode UIKit, màn profile + UITableView fixture, Auto Layout cơ bản"
+    },
+    {
+      "id": "IH02",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "merged",
+      "date": "",
+      "slot": "",
+      "text": "I01-H list fixture bằng UITableView + data source"
+    },
+    {
+      "id": "IH03",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-18",
+      "slot": "Mobile H 60′",
+      "text": "I01-H loading/empty/error; list → detail bằng UINavigationController; log viewDidLoad vs viewDidAppear, so với Activity"
+    },
+    {
+      "id": "IH04",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "merged",
+      "date": "",
+      "slot": "",
+      "text": "I01-H list → detail bằng UINavigationController; so lifecycle với Activity"
+    },
+    {
+      "id": "IH05",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-22",
+      "slot": "Mobile H 45′",
+      "text": "I02-H tạo retain cycle controller → service → closure; mở/đóng màn, thấy deinit không chạy"
+    },
+    {
+      "id": "IH06",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-23",
+      "slot": "Mobile H 90′",
+      "text": "I02-H sửa bằng [weak self] có lý do; Memory Graph xác nhận controller được giải phóng"
+    },
+    {
+      "id": "IH07",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-24",
+      "slot": "Mobile H 45′",
+      "text": "I03-H URLSession tới fixture: request chậm + lỗi; decode Codable có case lỗi; cố tình update sai queue → Main Thread Checker"
+    },
+    {
+      "id": "IH08",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "merged",
+      "date": "",
+      "slot": "",
+      "text": "I03-H UI đúng main queue; cố tình update sai queue, quan sát Main Thread Checker"
+    },
+    {
+      "id": "IH09",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-25",
+      "slot": "Mobile H 60′",
+      "text": "I03-H cancel task khi pop controller; tái hiện response về sau pop"
+    },
+    {
+      "id": "IH10",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I03",
+      "tier": "P0",
+      "gate": "CP3a iOS legacy",
+      "target": "2026-12-29",
+      "status": "todo",
+      "date": "2026-12-29",
+      "slot": "Mobile H 45′",
+      "text": "I03-H sửa race + nói lại → GATE iOS legacy"
+    },
+    {
+      "id": "IH11",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-30",
+      "slot": "Mobile H 90′",
+      "text": "I04-H port profile + list sang SwiftUI: State/Binding, StateObject/Observation theo deployment target, NavigationStack"
+    },
+    {
+      "id": "IH12",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "merged",
+      "date": "",
+      "slot": "",
+      "text": "I04-H list + navigation; StateObject/Observation theo deployment target"
+    },
+    {
+      "id": "IH13",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-31",
+      "slot": "Mobile H 45′",
+      "text": "I04-H draft không reset ngoài ý muốn; đổi identity để quan sát reset"
+    },
+    {
+      "id": "IH14",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-05",
+      "slot": "Mobile H 45′",
+      "text": "I05-H URLSession async/await, .task modifier"
+    },
+    {
+      "id": "IH15",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-06",
+      "slot": "Mobile H 90′",
+      "text": "I05-H task cancel khi rời view, MainActor cho UI state"
+    },
+    {
+      "id": "IH16",
+      "area": "mobile",
+      "mode": "H",
+      "card": "I05",
+      "tier": "P0",
+      "gate": "CP3 iOS modern + quyết định cắt P1",
+      "target": "2027-01-07",
+      "status": "todo",
+      "date": "2027-01-07",
+      "slot": "Mobile H 45′",
+      "text": "I05-H nói lại cancellation + MainActor bằng lab → GATE iOS modern (UIKit wrapper chuyển P2)"
+    },
+    {
+      "id": "MH21",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-08",
+      "slot": "Mobile H 60′",
+      "text": "R01/R02-H RN fixture app: class → hooks, test fetch race khi đổi user"
+    },
+    {
+      "id": "MH22",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R03",
+      "tier": "P0",
+      "gate": "CP-R RN foundations",
+      "target": "2027-01-09",
+      "status": "todo",
+      "date": "2027-01-09",
+      "slot": "Mobile H 90′",
+      "text": "R03-H list đủ lớn, tạo jank có chủ đích, đo trước/sau trên release-like build → GATE RN foundations"
+    },
+    {
+      "id": "MM1",
+      "area": "mobile",
+      "mode": "H",
+      "card": "MOCK",
+      "tier": "P0",
+      "gate": "Mini-mock #1",
+      "target": "2027-01-10",
+      "status": "todo",
+      "date": "2027-01-10",
+      "slot": "Mobile H 60′",
+      "text": "MINI-MOCK #1 (90′): iOS ARC/concurrency + RN rerender/FlatList/threads + 1 system design ngắn; ghi gap"
+    },
+    {
+      "id": "MH23",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-13",
+      "slot": "Mobile H 90′",
+      "text": "R04-H pin RN release còn legacy arch; app-info NativeModule Android"
+    },
+    {
+      "id": "MH24",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R04",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-13",
+      "slot": "Mobile H 120′",
+      "text": "R04-H Promise success/error + event + listener cleanup"
+    },
+    {
+      "id": "RH01",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R05",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-14",
+      "slot": "Mobile H 45′",
+      "text": "R05-H thêm module iOS: Obj-C export (RCT_EXTERN_MODULE) + Swift implementation"
+    },
+    {
+      "id": "RH02",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R05",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-15",
+      "slot": "Mobile H 60′",
+      "text": "R05-H Promise success/error + event start/stop"
+    },
+    {
+      "id": "RH03",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R05",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-19",
+      "slot": "Mobile H 45′",
+      "text": "R05-H cleanup listener + ghi chú linking/Pods"
+    },
+    {
+      "id": "PB01",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R06",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "[Plan B] R06-H native view trên iOS (props/events, cleanup)"
+    },
+    {
+      "id": "MH26",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R06",
+      "tier": "P1",
+      "gate": "CP4 legacy integration",
+      "target": "2027-01-20",
+      "status": "todo",
+      "date": "2027-01-20",
+      "slot": "Mobile H 90′",
+      "text": "R06-H native view Android: đổi prop, nhận event; tái hiện + sửa thread/listener bug → GATE legacy integration"
+    },
+    {
+      "id": "MH27",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R07",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-22",
+      "slot": "Mobile H 60′",
+      "text": "R07-H RN modern release, Codegen spec, TurboModule Android + error/lifetime test (iOS port = P2)"
+    },
+    {
+      "id": "PB02",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R07",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "[Plan B] R07-H TurboModule trên iOS + so sánh registration hai platform"
+    },
+    {
+      "id": "MH28",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R08",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "R08-H port native view sang Fabric (Android) + 1 ghi chú đo có device/build/sample"
+    },
+    {
+      "id": "PB03",
+      "area": "mobile",
+      "mode": "H",
+      "card": "R08",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "[Plan B] R08-H Fabric view iOS + measurement old vs new cùng input"
+    },
+    {
+      "id": "PB04",
+      "area": "mobile",
+      "mode": "H",
+      "card": "E01",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "[Plan B] E01-H config plugin tái tạo được qua prebuild"
+    },
+    {
+      "id": "MH29",
+      "area": "mobile",
+      "mode": "H",
+      "card": "E02",
+      "tier": "P0",
+      "gate": "CP5 feature freeze",
+      "target": "2027-01-27",
+      "status": "todo",
+      "date": "2027-01-27",
+      "slot": "Mobile H 120′",
+      "text": "E01-H dev build chạy module ngoài Expo Go; E02-H leave flow API/DB thật, 2 user, 401/403, retry"
+    },
+    {
+      "id": "PB05",
+      "area": "mobile",
+      "mode": "H",
+      "card": "E02",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "[Plan B] E02-H offline/retry + release build notes chạy lại được"
+    },
+    {
+      "id": "MH30",
+      "area": "mobile",
+      "mode": "H",
+      "card": "Q02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-27",
+      "slot": "Mobile H 90′",
+      "text": "MOCK #2 (90 phút, ≥ 48h sau Mock #1): debug một bug chưa xem trước + 3 project stories"
+    },
+    {
+      "id": "MH31",
+      "area": "mobile",
+      "mode": "H",
+      "card": "Q02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-28",
+      "slot": "Mobile H 60′",
+      "text": "Clean checkout: build lại mobile/API/DB/web từ đầu, demo end-to-end; tổng hợp evidence + gap list cho review 01/03"
+    },
+    {
+      "id": "BC01",
+      "area": "backend",
+      "mode": "C",
+      "card": "B01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-10",
+      "slot": "Backend C 45′",
+      "text": "B01-C 5 tình huống: String, mutable map key, tenant field, inject interface, @Transactional self-invocation"
+    },
+    {
+      "id": "BH01",
+      "area": "backend",
+      "mode": "H",
+      "card": "B01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-11",
+      "slot": "Backend H 120′",
+      "text": "B01-H chạy lại test java-lab + backend; viết test tái hiện 2 gap từ interview review"
+    },
+    {
+      "id": "BC02",
+      "area": "backend",
+      "mode": "C",
+      "card": "B02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-14",
+      "slot": "Backend C 30′",
+      "text": "B02-C trace token valid/missing/malformed/expired/tampered; decode ≠ verify"
+    },
+    {
+      "id": "BH02",
+      "area": "backend",
+      "mode": "H",
+      "card": "B02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-14",
+      "slot": "Backend H 30′",
+      "text": "B02-H Lesson 29: sửa MeControllerTest đang fail, JwtAuthFilter → /api/me"
+    },
+    {
+      "id": "BC03",
+      "area": "backend",
+      "mode": "C",
+      "card": "B02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-17",
+      "slot": "Backend C 45′",
+      "text": "B02-C 401 vs 403; secret để ở đâu; không tin userId từ client"
+    },
+    {
+      "id": "BH03",
+      "area": "backend",
+      "mode": "H",
+      "card": "B02",
+      "tier": "P0",
+      "gate": "B02 Bearer /me",
+      "target": "2026-11-18",
+      "status": "todo",
+      "date": "2026-11-18",
+      "slot": "Backend H 120′",
+      "text": "B02-H test expired/tampered, đưa secret ra env → B02 pass"
+    },
+    {
+      "id": "BC04",
+      "area": "backend",
+      "mode": "C",
+      "card": "B03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-24",
+      "slot": "Backend C 45′",
+      "text": "B03-C PK/FK, JOIN, NULL 3-valued logic, bẫy LEFT JOIN + WHERE"
+    },
+    {
+      "id": "BH04",
+      "area": "backend",
+      "mode": "H",
+      "card": "B03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-25",
+      "slot": "Backend H 120′",
+      "text": "B03-H migration bảng leaves + FK/unique/check constraints"
+    },
+    {
+      "id": "BC05",
+      "area": "backend",
+      "mode": "C",
+      "card": "B03",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-28",
+      "slot": "Backend C 30′",
+      "text": "B03-C aggregation, date/time, soft-delete uniqueness"
+    },
+    {
+      "id": "BH05",
+      "area": "backend",
+      "mode": "H",
+      "card": "B03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-28",
+      "slot": "Backend H 30′",
+      "text": "B03-H tự viết 5 query trên fixture (user không có leave, count theo status, …)"
+    },
+    {
+      "id": "BC06",
+      "area": "backend",
+      "mode": "C",
+      "card": "B04",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-01",
+      "slot": "Backend C 45′",
+      "text": "B04-C versioned migration/seed, parameter binding, password hashing, chọn JPA hay MyBatis"
+    },
+    {
+      "id": "BH06",
+      "area": "backend",
+      "mode": "H",
+      "card": "B04",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-02",
+      "slot": "Backend H 120′",
+      "text": "B04-H ADR chọn data-access; Flyway hoá db/migrations; seed dữ liệu giả"
+    },
+    {
+      "id": "BC07",
+      "area": "backend",
+      "mode": "C",
+      "card": "B04",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-08",
+      "slot": "Backend C 45′",
+      "text": "B04-C review: SQL nối chuỗi, password plaintext; vẽ luồng login từ DB"
+    },
+    {
+      "id": "BH07",
+      "area": "backend",
+      "mode": "H",
+      "card": "B04",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-09",
+      "slot": "Backend H 120′",
+      "text": "B04-H DB-backed login + password encoder, bỏ hardcoded"
+    },
+    {
+      "id": "BC08",
+      "area": "backend",
+      "mode": "C",
+      "card": "B05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-15",
+      "slot": "Backend C 45′",
+      "text": "B05-C bảng create/read/approve/reject theo actor × state; error contract"
+    },
+    {
+      "id": "BH08",
+      "area": "backend",
+      "mode": "H",
+      "card": "B05",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-16",
+      "slot": "Backend H 120′",
+      "text": "B05-H create/list/detail leave + validation ngày"
+    },
+    {
+      "id": "BC09",
+      "area": "backend",
+      "mode": "C",
+      "card": "B05",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-19",
+      "slot": "Backend C 30′",
+      "text": "B05-C IDOR: user A đoán ID leave của B"
+    },
+    {
+      "id": "BH09",
+      "area": "backend",
+      "mode": "H",
+      "card": "B05",
+      "tier": "P1",
+      "gate": "B05 Leave API",
+      "target": "2026-12-19",
+      "status": "todo",
+      "date": "2026-12-19",
+      "slot": "Backend H 30′",
+      "text": "B05-H ownership/role tests, HTTP errors rõ → B05 pass (mở W03b)"
+    },
+    {
+      "id": "BC10",
+      "area": "backend",
+      "mode": "C",
+      "card": "B06",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-26",
+      "slot": "Backend C 30′",
+      "text": "B06-C timeline 2 manager duyệt/từ chối cùng lúc; lost update"
+    },
+    {
+      "id": "BH10",
+      "area": "backend",
+      "mode": "H",
+      "card": "B06",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-26",
+      "slot": "Backend H 30′",
+      "text": "B06-H approve/reject trong transaction, failure giữa chừng → rollback thật"
+    },
+    {
+      "id": "BC11",
+      "area": "backend",
+      "mode": "C",
+      "card": "B06",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-02",
+      "slot": "Backend C 30′",
+      "text": "B06-C optimistic version vs conditional update vs lock; conflict response"
+    },
+    {
+      "id": "BH11",
+      "area": "backend",
+      "mode": "H",
+      "card": "B06",
+      "tier": "P1",
+      "gate": "B06 Transaction",
+      "target": "2026-12-30",
+      "status": "todo",
+      "date": "2026-12-30",
+      "slot": "Backend H 120′",
+      "text": "B06-H concurrent test có kiểm soát → B06 pass (mở W04, E02)"
+    },
+    {
+      "id": "BC12",
+      "area": "backend",
+      "mode": "C",
+      "card": "B07",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "B07-C composite/partial index, EXPLAIN ANALYZE, pagination, N+1"
+    },
+    {
+      "id": "BH12",
+      "area": "backend",
+      "mode": "H",
+      "card": "B07",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "B07-H seed dữ liệu lớn, query plan trước/sau index"
+    },
+    {
+      "id": "BC13",
+      "area": "backend",
+      "mode": "C",
+      "card": "B08",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-12",
+      "slot": "Backend C 45′",
+      "text": "B08-C unknown outcome, idempotency key, replay response"
+    },
+    {
+      "id": "BH13",
+      "area": "backend",
+      "mode": "H",
+      "card": "B08",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "B08-H submit lặp cùng key/khác payload, giả lập mất response"
+    },
+    {
+      "id": "BC14",
+      "area": "backend",
+      "mode": "C",
+      "card": "B-retest",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-16",
+      "slot": "Backend C 30′",
+      "text": "Retest backend: transaction, SQL, query plan (không nhìn note) + chuẩn bị câu bảo vệ cho mock"
+    },
+    {
+      "id": "BH14",
+      "area": "backend",
+      "mode": "H",
+      "card": "E02",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-02",
+      "slot": "Backend H 30′",
+      "text": "Backend hỗ trợ E02: API cho RN, sửa bug integration, log an toàn"
+    },
+    {
+      "id": "BH15",
+      "area": "backend",
+      "mode": "H",
+      "card": "Q02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-24",
+      "slot": "Backend H 90′",
+      "text": "MOCK #1 (60 phút mobile/native boundary + 45 phút review feedback)"
+    },
+    {
+      "id": "WH01",
+      "area": "web",
+      "mode": "H",
+      "card": "W01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-15",
+      "slot": "Web H 60′",
+      "text": "Setup: kiểm toolchain web (Node LTS) trên máy cá nhân; đọc lại giáo án W01; ghim Study-Calendar trong Obsidian"
+    },
+    {
+      "id": "WC01",
+      "area": "web",
+      "mode": "C",
+      "card": "W01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-12",
+      "slot": "Web C 45′",
+      "text": "W01-C TS: union/discriminated union, narrowing, type ≠ runtime validation"
+    },
+    {
+      "id": "WH02",
+      "area": "web",
+      "mode": "H",
+      "card": "W01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-22",
+      "slot": "Web H 60′",
+      "text": "W01-H scaffold web/ (Vite React-TS), type Leave/LoadState, parse boundary"
+    },
+    {
+      "id": "WC02",
+      "area": "web",
+      "mode": "C",
+      "card": "W01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-14",
+      "slot": "Web C 30′",
+      "text": "W01-C practice: missing case, mutation, stale closure"
+    },
+    {
+      "id": "WH03",
+      "area": "web",
+      "mode": "H",
+      "card": "W01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-29",
+      "slot": "Web H 60′",
+      "text": "W01-H manager screen fixture, typecheck sạch → W01 pass"
+    },
+    {
+      "id": "WC03",
+      "area": "web",
+      "mode": "C",
+      "card": "W02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-19",
+      "slot": "Web C 45′",
+      "text": "W02-C controlled input, state ownership, derived state"
+    },
+    {
+      "id": "WH04",
+      "area": "web",
+      "mode": "H",
+      "card": "W02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-06",
+      "slot": "Web H 60′",
+      "text": "W02-H list + filter + form trên fixture"
+    },
+    {
+      "id": "WC04",
+      "area": "web",
+      "mode": "C",
+      "card": "W02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-26",
+      "slot": "Web C 45′",
+      "text": "W02-C effect cleanup, stale fetch khi filter đổi"
+    },
+    {
+      "id": "WH05",
+      "area": "web",
+      "mode": "H",
+      "card": "W02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-13",
+      "slot": "Web H 60′",
+      "text": "W02-H ignore stale result + test một bug thật"
+    },
+    {
+      "id": "WC05",
+      "area": "web",
+      "mode": "C",
+      "card": "W02",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-28",
+      "slot": "Web C 30′",
+      "text": "W02-C You Might Not Need an Effect; validation form"
+    },
+    {
+      "id": "WH06",
+      "area": "web",
+      "mode": "H",
+      "card": "W02",
+      "tier": "P0",
+      "gate": "W02 React state",
+      "target": "2026-12-20",
+      "status": "todo",
+      "date": "2026-12-20",
+      "slot": "Web H 60′",
+      "text": "W02-H form validation errors → W02 pass"
+    },
+    {
+      "id": "WC06",
+      "area": "web",
+      "mode": "C",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-03",
+      "slot": "Web C 45′",
+      "text": "W03-C HTTP DTO, cache key, account/tenant boundary (TanStack Query)"
+    },
+    {
+      "id": "WH07",
+      "area": "web",
+      "mode": "H",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-23",
+      "slot": "Web H 120′",
+      "text": "W03a-H data layer với mock API (fixture server/MSW), loading/error/retry"
+    },
+    {
+      "id": "WC07",
+      "area": "web",
+      "mode": "C",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-10",
+      "slot": "Web C 45′",
+      "text": "W03-C 401/403, xoá session, cancellation"
+    },
+    {
+      "id": "WH08",
+      "area": "web",
+      "mode": "H",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-27",
+      "slot": "Web H 60′",
+      "text": "W03a-H hoàn thiện cache key + error states"
+    },
+    {
+      "id": "WC08",
+      "area": "web",
+      "mode": "C",
+      "card": "W-retest",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-19",
+      "slot": "Web C 30′",
+      "text": "Retest W01/W02 không nhìn note"
+    },
+    {
+      "id": "WH09",
+      "area": "web",
+      "mode": "H",
+      "card": "BUFFER",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "BUFFER web: bù buổi lỡ hoặc refactor nhỏ (cắt đầu tiên khi trễ)"
+    },
+    {
+      "id": "WC09",
+      "area": "web",
+      "mode": "C",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-26",
+      "slot": "Web C 30′",
+      "text": "W03b-C trace đổi account trong lúc fetch"
+    },
+    {
+      "id": "WH10",
+      "area": "web",
+      "mode": "H",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-03",
+      "slot": "Web H 60′",
+      "text": "W03b-H nối API thật (cần B05), 2 user, typed response"
+    },
+    {
+      "id": "WC10",
+      "area": "web",
+      "mode": "C",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-02",
+      "slot": "Web C 30′",
+      "text": "W03b-C token hết hạn, không log token"
+    },
+    {
+      "id": "WH11",
+      "area": "web",
+      "mode": "H",
+      "card": "W03",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-06",
+      "slot": "Web H 120′",
+      "text": "W03b-H expired token/error/retry → W03 pass"
+    },
+    {
+      "id": "WC11",
+      "area": "web",
+      "mode": "C",
+      "card": "W04",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "W04-C mutation states, disable khi pending"
+    },
+    {
+      "id": "WH12",
+      "area": "web",
+      "mode": "H",
+      "card": "W04",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "W04-H approve/reject (cần B06), refetch/invalidate"
+    },
+    {
+      "id": "WC12",
+      "area": "web",
+      "mode": "C",
+      "card": "W04",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "W04-C timeout/conflict: click ≠ đã duyệt"
+    },
+    {
+      "id": "WH13",
+      "area": "web",
+      "mode": "H",
+      "card": "W04",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "W04-H test conflict + submit lỗi"
+    },
+    {
+      "id": "WC13",
+      "area": "web",
+      "mode": "C",
+      "card": "W04",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "W04-C optimistic update: khi nào đáng, rollback UI"
+    },
+    {
+      "id": "WH14",
+      "area": "web",
+      "mode": "H",
+      "card": "W04",
+      "tier": "P2",
+      "gate": "W04 Manager flow",
+      "target": "2027-01-24",
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "W04-H recover sau unknown/error → W04 pass"
+    },
+    {
+      "id": "WC14",
+      "area": "web",
+      "mode": "C",
+      "card": "W-retest",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "Retest web: state/cache/effect"
+    },
+    {
+      "id": "WH15",
+      "area": "web",
+      "mode": "H",
+      "card": "E02",
+      "tier": "P2",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "",
+      "slot": "",
+      "text": "Web hỗ trợ E02: manager duyệt đơn tạo từ mobile"
+    },
+    {
+      "id": "WC15",
+      "area": "web",
+      "mode": "C",
+      "card": "Q02",
+      "tier": "P1",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-23",
+      "slot": "Web C 45′",
+      "text": "Mock week: luyện giải thích React state/cache trong 2 phút"
+    },
+    {
+      "id": "Q01",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-08",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: Big-O + array/HashMap (1 bài)"
+    },
+    {
+      "id": "Q02",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-13",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + English: pitch 90 giây"
+    },
+    {
+      "id": "Q03",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-15",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: two pointers"
+    },
+    {
+      "id": "QK1",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "Checkpoint nhịp 2 tuần",
+      "target": "2026-11-22",
+      "status": "todo",
+      "date": "2026-11-22",
+      "slot": "Review 30′",
+      "text": "CHECKPOINT đo nhịp: giờ thật 2 tuần, % buổi xong, A01-H + A02-H + B02 /me xong chưa → < 70% thì cắt P1 ngay (Contingency)"
+    },
+    {
+      "id": "Q04",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-27",
+      "slot": "Review 30′",
+      "text": "(nội dung riêng)"
+    },
+    {
+      "id": "Q05",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-11-29",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: sliding window"
+    },
+    {
+      "id": "Q06",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-04",
+      "slot": "Review 30′",
+      "text": "(nội dung riêng)"
+    },
+    {
+      "id": "Q07",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-06",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: stack/queue"
+    },
+    {
+      "id": "Q08",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-11",
+      "slot": "Review 30′",
+      "text": "U01 Upgrade radar: radar hr-core + đề xuất 5 câu + story release hardening (signing, SDK 35 / 16 KB) — đọc trước Lessons/U01"
+    },
+    {
+      "id": "Q09",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-13",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: binary search"
+    },
+    {
+      "id": "Q10",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-18",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + English: giải thích Bridge vs JSI trong 2 phút"
+    },
+    {
+      "id": "Q11",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-20",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: tree BFS/DFS"
+    },
+    {
+      "id": "Q12",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-25",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + English: Android old → modern trade-off"
+    },
+    {
+      "id": "Q13",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2026-12-27",
+      "slot": "Review 30′",
+      "text": "Retest queue 10′ + DSA: làm lại 2 bài đã sai"
+    },
+    {
+      "id": "Q15",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-03",
+      "slot": "Review 30′",
+      "text": "System design 20′: leave app offline-first (tạo đơn khi offline, đồng bộ, xung đột)"
+    },
+    {
+      "id": "Q16",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-08",
+      "slot": "Review 30′",
+      "text": "Story STAR (EN): một bug lifecycle/memory mình tự tìm và sửa"
+    },
+    {
+      "id": "Q17",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-10",
+      "slot": "Review 30′",
+      "text": "DSA: HashMap/Set + edge cases (làm lại nếu đã sai)"
+    },
+    {
+      "id": "Q18",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-15",
+      "slot": "Review 30′",
+      "text": "AI review drill: tìm lỗi trong đoạn code “AI viết” (lifecycle/effect/transaction)"
+    },
+    {
+      "id": "Q19",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-17",
+      "slot": "Review 30′",
+      "text": "System design 20′: danh sách 10k đơn có tìm kiếm + phân trang trên mobile"
+    },
+    {
+      "id": "Q20",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-22",
+      "slot": "Review 30′",
+      "text": "English 2′: giải thích RN New Architecture (JSI/TurboModule/Fabric) cho người không biết"
+    },
+    {
+      "id": "Q21",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-24",
+      "slot": "Review 30′",
+      "text": "Story STAR (EN): quyết định kỹ thuật có trade-off (RN vs native / legacy → modern)"
+    },
+    {
+      "id": "Q22",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-29",
+      "slot": "Review 30′",
+      "text": "DSA: string/array two pointers (bài mới)"
+    },
+    {
+      "id": "Q23",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-01-31",
+      "slot": "Review 30′",
+      "text": "System design 20′: push notification duyệt đơn — luồng, token, deep link khi chưa đăng nhập"
+    },
+    {
+      "id": "Q24",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-12",
+      "slot": "Review 30′",
+      "text": "English: câu hỏi hành vi thường gặp (conflict, deadline, feedback) — 2 câu"
+    },
+    {
+      "id": "Q25",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-14",
+      "slot": "Review 30′",
+      "text": "Retest tổng: 5 câu bẫy khó nhất từ tracker, không nhìn note"
+    },
+    {
+      "id": "Q26",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-19",
+      "slot": "Review 30′",
+      "text": "Story STAR (EN): release/upgrade (nối U01) — bản 90 giây"
+    },
+    {
+      "id": "Q14",
+      "area": "review",
+      "mode": "",
+      "card": "Q01",
+      "tier": "P0",
+      "gate": "",
+      "target": null,
+      "status": "todo",
+      "date": "2027-02-26",
+      "slot": "Review 30′",
+      "text": "English: self-intro 90 giây bản cuối"
+    }
+  ],
+  "checkpoints": [
+    {
+      "gate": "B02 Bearer /me",
+      "target": "2026-11-18",
+      "forecast": "2026-11-18",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "Checkpoint nhịp 2 tuần",
+      "target": "2026-11-22",
+      "forecast": "2026-11-22",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP1 Android legacy",
+      "target": "2026-11-27",
+      "forecast": "2026-11-27",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP2 Android modern",
+      "target": "2026-12-12",
+      "forecast": "2026-12-12",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "Mini-mock #0",
+      "target": "2026-12-16",
+      "forecast": "2026-12-16",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "B05 Leave API",
+      "target": "2026-12-19",
+      "forecast": "2026-12-19",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "W02 React state",
+      "target": "2026-12-20",
+      "forecast": "2026-12-20",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP3a iOS legacy",
+      "target": "2026-12-29",
+      "forecast": "2026-12-29",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "B06 Transaction",
+      "target": "2026-12-30",
+      "forecast": "2026-12-30",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP3 iOS modern + quyết định cắt P1",
+      "target": "2027-01-07",
+      "forecast": "2027-01-07",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP-R RN foundations",
+      "target": "2027-01-09",
+      "forecast": "2027-01-09",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "Mini-mock #1",
+      "target": "2027-01-10",
+      "forecast": "2027-01-10",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP4 legacy integration",
+      "target": "2027-01-20",
+      "forecast": "2027-01-20",
+      "delta": 0,
+      "status": "đúng hạn"
+    },
+    {
+      "gate": "CP5 feature freeze",
+      "target": "2027-01-27",
+      "forecast": "2027-01-27",
+      "delta": 0,
+      "status": "đúng hạn"
+    }
+  ],
+  "activity": {
+    "2026-12-02": 2,
+    "2026-12-01": 9,
+    "2026-11-30": 1,
+    "2026-11-29": 20,
+    "2026-11-28": 5,
+    "2026-11-22": 9,
+    "2026-11-17": 2,
+    "2026-11-16": 5,
+    "2026-11-15": 9,
+    "2026-11-08": 6,
+    "2026-11-07": 8,
+    "2026-10-13": 29,
+    "2026-09-29": 4,
+    "2026-06-15": 2,
+    "2026-06-14": 1,
+    "2026-05-27": 2,
+    "2026-05-26": 2,
+    "2026-05-24": 3,
+    "2026-11-06": 2,
+    "2026-10-14": 1,
+    "2026-09-30": 1,
+    "2026-08-24": 1,
+    "2026-07-16": 1,
+    "2026-06-13": 1,
+    "2026-06-09": 2,
+    "2026-06-05": 1,
+    "2026-06-04": 1
+  },
+  "skillEvents": [
+    {
+      "date": "2026-05-27",
+      "skill": "Docker",
+      "from": null,
+      "to": 30
+    },
+    {
+      "date": "2026-05-27",
+      "skill": "PostgreSQL",
+      "from": null,
+      "to": 30
+    },
+    {
+      "date": "2026-05-27",
+      "skill": "Git & team workflow",
+      "from": null,
+      "to": 30
+    },
+    {
+      "date": "2026-06-14",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 5
+    },
+    {
+      "date": "2026-06-14",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 8
+    },
+    {
+      "date": "2026-07-06",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 12
+    },
+    {
+      "date": "2026-07-06",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 15
+    },
+    {
+      "date": "2026-07-06",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 18
+    },
+    {
+      "date": "2026-07-06",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 20
+    },
+    {
+      "date": "2026-07-07",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 23
+    },
+    {
+      "date": "2026-07-07",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 26
+    },
+    {
+      "date": "2026-07-11",
+      "skill": "System design",
+      "from": null,
+      "to": 12
+    },
+    {
+      "date": "2026-07-11",
+      "skill": "Architecture / clean code",
+      "from": null,
+      "to": 20
+    },
+    {
+      "date": "2026-07-11",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 29
+    },
+    {
+      "date": "2026-07-11",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 33
+    },
+    {
+      "date": "2026-07-11",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 37
+    },
+    {
+      "date": "2026-07-11",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 41
+    },
+    {
+      "date": "2026-07-16",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 45
+    },
+    {
+      "date": "2026-07-23",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 48
+    },
+    {
+      "date": "2026-07-23",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 51
+    },
+    {
+      "date": "2026-08-11",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 54
+    },
+    {
+      "date": "2026-08-19",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 57
+    },
+    {
+      "date": "2026-08-21",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 60
+    },
+    {
+      "date": "2026-08-22",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 63
+    },
+    {
+      "date": "2026-08-24",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 66
+    },
+    {
+      "date": "2026-08-24",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 69
+    },
+    {
+      "date": "2026-08-24",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 72
+    },
+    {
+      "date": "2026-08-24",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 75
+    },
+    {
+      "date": "2026-08-25",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 78
+    },
+    {
+      "date": "2026-08-25",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 82
+    },
+    {
+      "date": "2026-08-25",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 85
+    },
+    {
+      "date": "2026-08-25",
+      "skill": "Java / Spring Boot",
+      "from": null,
+      "to": 88
+    },
+    {
+      "date": "2026-09-29",
+      "skill": "React Native",
+      "from": null,
+      "to": 22
+    },
+    {
+      "date": "2026-09-29",
+      "skill": "React Native",
+      "from": null,
+      "to": 28
+    },
+    {
+      "date": "2026-10-13",
+      "skill": "Java / Spring Boot",
+      "from": 88,
+      "to": 60
+    },
+    {
+      "date": "2026-12-01",
+      "skill": "TypeScript",
+      "from": 10,
+      "to": 15
+    },
+    {
+      "date": "2026-12-01",
+      "skill": "System design",
+      "from": 12,
+      "to": 16
+    },
+    {
+      "date": "2026-12-01",
+      "skill": "Architecture / clean code",
+      "from": 23,
+      "to": 26
+    }
+  ]
+}

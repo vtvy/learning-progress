@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-12-18",
+    "journey": 22,
+    "skills": {
+      "PostgreSQL": 30,
+      "Docker": 30,
+      "Git & team workflow": 30,
+      "React Native": 28,
+      "Android native (Kotlin/Java)": 20,
+      "iOS native (Swift)": 18,
+      "Flutter": 22,
+      "Architecture / clean code": 26,
+      "TypeScript": 15,
+      "Networking": 18,
+      "React (web)": 5,
+      "System design": 16,
+      "Node.js (backend)": 0,
+      "Java / Spring Boot": 60
+    },
+    "phases": {
+      "1 · Foundations (Docker · Postgres · Git)": 80,
+      "2 · Backend (Java/Spring first, then Node)": 50,
+      "3 · Web frontend (React → TS)": 0,
+      "4 · Mobile (RN · Flutter · native progressions)": 0,
+      "5 · Cross-cutting (networking · system design · architecture)": 5
+    },
+    "cards": {
+      "c": 0,
+      "h": 0,
+      "total": 37
+    },
+    "sessions": {
+      "done": 0,
+      "scheduled": 142
+    }
+  }
+]

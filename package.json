@@ -1,0 +1,11 @@
+{
+  "name": "learning-progress",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static learning-progress site, synced from hr-core and Obsidian notes",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "dev": "node scripts/serve.mjs"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Learning Progress",
+  "subtitle": "Mobile Middle (RN + native) → Tech Lead",
+  "targetDate": "2027-03-01",
+  "planBDate": "2027-04-30",
+  "hrCoreDir": "C:/path/to/hr-core",
+  "vaultDir": "D:/path/to/obsidian-vault",
+  "learningSubdir": "Learning",
+  "tagline": "Một dòng mô tả mục tiêu học",
+  "redact": [
+    {
+      "pattern": "\\bSecretProjectName\\b",
+      "replace": "work project"
+    },
+    {
+      "pattern": "\\bMyColleague\\b",
+      "replace": "teammate"
+    }
+  ],
+  "omit": [
+    "regex của dòng không muốn public"
+  ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Progress</title>
+  <meta name="description" content="Tiến độ học: mobile (Android · iOS · React Native), backend, web — cập nhật từ Obsidian notes và hr-core.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c9cff'/><path d='M8 22l5-6 4 3 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // áp theme trước khi vẽ để không bị nháy
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M7 22l5-6 4 3 8-10" /></svg>
+        </span>
+        <div>
+          <h1 id="title">Learning Progress</h1>
+          <p id="subtitle" class="muted"></p>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Mục">
+        <a href="#skills">Kỹ năng</a>
+        <a href="#cards">Card</a>
+        <a href="#milestones">Mốc</a>
+        <a href="#schedule">Lịch</a>
+        <a href="#history">Theo thời gian</a>
+        <a href="#log">Nhật ký</a>
+      </nav>
+      <button id="theme" class="icon-btn" type="button" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+    <div class="loading" id="loading">Đang tải dữ liệu…</div>
+  </main>
+
+  <footer class="wrap footer muted" id="footer"></footer>
+
+  <dialog id="card-dialog" class="dialog">
+    <form method="dialog"><button class="icon-btn close" aria-label="Đóng">✕</button></form>
+    <div id="card-dialog-body"></div>
+  </dialog>
+
+  <noscript><p class="wrap">Trang này cần JavaScript để hiển thị dữ liệu.</p></noscript>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>
